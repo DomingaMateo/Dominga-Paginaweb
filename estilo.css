@@ -1,0 +1,59 @@
+/* Quitar márgenes por defecto */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ENCABEZADO */
+* {
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e3a8a;
+    padding: 10px 40px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+nav {
+    margin-right: 20px;
+}
+
+/* Logo */
+.logo img {
+    height: 50px;
+}
+
+/* Menú */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+/* Botones */
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    background-color: #2563eb; /* azul claro */
+    padding: 8px 15px;
+    border-radius: 20px; /* border radius */
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+nav ul li a:hover {
+    background-color: #f59e0b; /* naranja */
+}
+
+/* Para que el contenido no quede escondido */
+section {
+    margin-top: 100px;
+    padding: 20px;
+}
